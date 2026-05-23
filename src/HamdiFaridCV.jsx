@@ -24,11 +24,11 @@ export default function HamdiFaridCV() {
                                 </p>
                                 <p className="flex items-start gap-2">
                                     <span className="mt-0.5">📍</span>
-                                    <span>Bhiwandi, Thane,<br/>Maharashtra, India</span>
+                                    <span>Bhiwandi, Thane,<br />Maharashtra, India</span>
                                 </p>
                                 <p className="flex items-center gap-2">
                                     <span>💼</span>
-                                    <a href="https://www.linkedin.com/in/hamdi-farid-6b8284203/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
+                                    <a href="https://www.linkedin.com/in/hamdi-farid-6b8284203" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">
                                         LinkedIn Profile
                                     </a>
                                 </p>
@@ -80,7 +80,7 @@ export default function HamdiFaridCV() {
                             </ul>
                         </section>
                     </div>
-                    
+
                     <div className="text-[10px] text-slate-500 text-center mt-auto">
                         Hamdi Farid • Page 1 of 2
                     </div>
@@ -234,7 +234,7 @@ export default function HamdiFaridCV() {
                             </div>
                         </section>
                     </div>
-                    
+
                     <div className="text-[10px] text-slate-500 text-center mt-auto">
                         Hamdi Farid • Page 2 of 2
                     </div>
