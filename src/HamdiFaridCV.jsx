@@ -125,7 +125,7 @@ export default function HamdiFaridCV() {
                                             <span className="text-[9px] font-semibold bg-slate-100 text-slate-600 px-1.5 py-0.5 rounded">
                                                 Jun 2025 – Present
                                             </span>
-                                            <p className="text-[9px] text-slate-400 mt-0.5">Airoli, MH</p>
+                                            <p className="text-[9px] text-slate-400 mt-0.5">Airoli (HYBRID), MH</p>
                                         </div>
                                     </div>
                                     <p className="text-[10px] text-gray-600 mt-1 leading-normal">
